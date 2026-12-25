@@ -1,0 +1,12 @@
+order_id,customer_id,order_date,category,amount,quantity
+ORD101,CUST001,2026-12-01,Electronics,12500,1
+ORD102,CUST002,2026-12-02,Office Supplies,3200,4
+ORD102,CUST002,2026-12-02,Office Supplies,3200,4
+ORD103,CUST003,2026-12-03,,1800,2
+ORD104,CUST004,2026-12-04,Electronics,invalid_price,1
+ORD105,CUST005,2026-12-05,Furniture,-4500,1
+ORD106,CUST001,not-a-date,Furniture,15000,2
+ORD107,CUST999,2026-12-07,Electronics,8900,1
+ORD108,CUST002,2026-12-08,Software,,3
+ORD109,CUST003,2026-12-09,Electronics,22000,2
+ORD110,CUST005,2026-12-10,Office Supplies,5400,5

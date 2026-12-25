@@ -1,0 +1,5 @@
+order_id,customer_id,order_date,category,amount,quantity,customer_name,city,segment
+ORD101,CUST001,2026-12-01,Electronics,12500.0,1,Aarav Sharma,Pune,Retail
+ORD102,CUST002,2026-12-02,Office Supplies,3200.0,4,Meera Nair,Bengaluru,Enterprise
+ORD109,CUST003,2026-12-09,Electronics,22000.0,2,Rohan Deshmukh,Mumbai,Retail
+ORD110,CUST005,2026-12-10,Office Supplies,5400.0,5,Vikram Joshi,Pune,Enterprise

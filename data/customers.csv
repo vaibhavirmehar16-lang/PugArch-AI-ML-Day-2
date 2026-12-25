@@ -1,0 +1,6 @@
+customer_id,customer_name,city,segment
+CUST001,Aarav Sharma,Pune,Retail
+CUST002,Meera Nair,Bengaluru,Enterprise
+CUST003,Rohan Deshmukh,Mumbai,Retail
+CUST004,Sneha Kulkarni,Hyderabad,SMB
+CUST005,Vikram Joshi,Pune,Enterprise
